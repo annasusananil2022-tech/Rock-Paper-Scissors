@@ -1,0 +1,76 @@
+body {text-align: center;
+    margin: 0;}
+
+.background {position: fixed;
+    inset: 0;
+    background-color: maroon;
+    overflow: hidden;
+    z-index: -1;}
+
+h1 {font-family: Impact, "Arial Black", sans-serif;
+ -webkit-text-stroke:rgb(255, 184, 98) 0.1px;
+  letter-spacing: 0.1em;
+  font-size: 50px;
+  margin-top: 20px;
+  margin-bottom: 0px; }
+
+h2 {-webkit-text-stroke:rgb(113, 32, 5) 0.5px;
+    color: rgb(255, 255, 255);
+    font-family:  Impact, "Arial Black", sans-serif;
+    letter-spacing: 0.1em;
+    font-size: 20px;  }
+
+.blob {position: absolute;
+    border-radius: 50%;}
+
+.blob1 {background: rgb(255, 184, 98);
+    width: 300px;
+    height: 300px;
+    top: 10%;
+    left: 10%;
+    animation: float1 3s ease-in-out infinite alternate;}
+
+.blob2 {background-color: rgb(151, 241, 255);
+    width: 350px;
+    height: 350px;
+    bottom: 10%;
+    right: 10%;
+    animation: float2 5s ease-in-out infinite alternate;}
+
+.blob3 {background-color: rgb(229, 151, 255);
+    width: 150px;
+    height: 150px;
+    bottom: 15%;
+    border:rgb(213, 92, 253) 3px;
+    left: 20%;
+    animation: float3 5s ease-in-out infinite alternate;}
+
+@keyframes float1 {
+    from {transform: translate(0,0)}
+    to {transform: translate(150px, 100px)}
+}
+
+@keyframes float2 {
+    from {transform: translate(0,0)}
+    to {transform: translate(200px, -10px)}
+}
+
+@keyframes float3 {
+    from {transform: translate(0,0)}
+    to {transform: translate(-100px, -150px)}
+}
+
+.player-buttons {display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 50px;
+    margin-top: 10%;
+    align-items: flex-start;}
+
+.p-image-buttons {background: none;
+border: none;
+padding: 0;
+cursor: pointer;}
+
+.p-image-buttons img {height: 50px;
+width: auto;}
